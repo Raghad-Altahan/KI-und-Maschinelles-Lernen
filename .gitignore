@@ -9,3 +9,6 @@ venv/
 Thumbs.db
 result.csv
 *.zip
+# Original course datasets and templates
+neuronale-netzwerke/
+support-vector-machines/
